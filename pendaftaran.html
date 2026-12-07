@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Pemesanan | Kue mas al</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="frame-content form-halaman">
+    <h1>Form Pemesanan</h1>
+    <p class="sub">Isi rincian pesanan kue yang ingin Anda pesan.</p>
+
+    <form class="form-pesanan" id="form-pesanan">
+      <fieldset>
+        <legend>Data Pemesan</legend>
+
+        <label for="nama">Nama</label>
+        <input id="nama" name="nama" type="text" autocomplete="name" required>
+
+        <label for="telepon">Nomor WhatsApp</label>
+        <input id="telepon" name="telepon" type="tel" autocomplete="tel" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Rincian Pesanan</legend>
+
+        <label for="produk">Pilih kue</label>
+        <select id="produk" name="produk" required>
+          <option value="">-- Pilih kue --</option>
+          <option value="Kue Tart Coklat">Kue Tart Coklat</option>
+          <option value="Kue Tart Buah">Kue Tart Buah</option>
+          <option value="Cupcake Box">Cupcake Box</option>
+          <option value="Kue Endog">Kue Endog</option>
+          <option value="Putri Salju">Putri Salju</option>
+          <option value="Brownies Panggang">Brownies Panggang</option>
+          <option value="Bolu Pandan">Bolu Pandan</option>
+          <option value="Roti Sobek Keju">Roti Sobek Keju</option>
+        </select>
+
+        <label for="jumlah">Jumlah</label>
+        <input id="jumlah" name="jumlah" type="number" min="1" value="1" required>
+
+        <label for="tanggal">Tanggal dibutuhkan</label>
+        <input id="tanggal" name="tanggal" type="date" required>
+
+        <label for="pengiriman">Cara menerima pesanan</label>
+        <select id="pengiriman" name="pengiriman" required>
+          <option value="">-- Pilih cara menerima --</option>
+          <option value="Ambil sendiri">Ambil sendiri</option>
+          <option value="Kirim via kurir">Kirim via kurir</option>
+          <option value="Kirim ke Jakarta">Kirim ke Jakarta</option>
+          <option value="Kirim ke Bogor">Kirim ke Bogor</option>
+          <option value="Kirim ke Depok">Kirim ke Depok</option>
+          <option value="Kirim ke Bekasi">Kirim ke Bekasi</option>
+        </select>
+
+        <label for="alamat">Alamat pengantaran (isi jika memakai kurir)</label>
+        <textarea id="alamat" name="alamat" autocomplete="street-address"></textarea>
+
+        <label for="catatan">Catatan atau tulisan khusus</label>
+        <textarea id="catatan" name="catatan"></textarea>
+
+        <button class="btn" type="submit">Kirim Pesanan lewat WhatsApp</button>
+      </fieldset>
+    </form>
+
+    <p class="catatan-form">Setelah tombol ditekan, rincian pesanan akan terbuka otomatis di WhatsApp sebagai pesan yang siap dikirim. Pesan minimal H-1; untuk kue tart minimal H-3.</p>
+    <p id="tautan-cadangan" hidden>Jika WhatsApp tidak terbuka, <a id="tautan-whatsapp" target="_blank" rel="noopener">klik di sini untuk membuka pesan</a>.</p>
+  </main>
+  <script src="pendaftaran.js" defer></script>
+</body>
+</html>
